@@ -3,7 +3,7 @@
 > Summary of issues from [GitHub Issues](https://github.com/iyjaa/Kayls/issues).
 > For the full list, see GitHub.
 
-**Last updated**: 2026-10-30
+**Last updated**: 2026-12-07
 
 ---
 

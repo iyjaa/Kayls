@@ -13,7 +13,6 @@ Issues that have been reported but not yet fixed.
 
 | ID | Title | Type | Reported |
 |----|-------|------|----------|
-| #5 | [Docs] Create a tutorial for installing Kayls on Android/Termux | Other | 2026-10-28 |
 | #4 | [UI] Add tab bar for multiple files | Other | 2026-10-28 |
 | #3 | [Editor Core] Implement multiple cursors (Ctrl+D) | Other | 2026-10-28 |
 
@@ -35,6 +34,7 @@ Issues that have been fixed and merged. Contributors are credited below.
 
 | ID | Title | Type | Fixed by | Version |
 |----|-------|------|----------|---------|
+| #5 | [Docs] Create a tutorial for installing Kayls on Android/Termux | Other |  | 2026-12-07 |
 | #1 | testing for workflow | Other |  | 2026-10-30 |
 
 ---
